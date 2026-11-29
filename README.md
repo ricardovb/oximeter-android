@@ -35,4 +35,4 @@ The build files are old and have not been build-tested since this export. You ne
 ## License
 
 Apache License 2.0, see `LICENSE`. The license does not cover the app name and images, third-party names,
-logos or libraries, or the altitude sickness text in `strings.xml`, which cites www.diariodelviajero.com.
+logos or libraries.
