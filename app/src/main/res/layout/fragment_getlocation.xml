@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/RootView"
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:padding="12dp">
+
+    <LinearLayout
+        android:id="@+id/linearLayoutSetLocation"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:orientation="vertical"
+        android:paddingRight="20dp"
+        android:paddingLeft="20dp"
+        android:layout_above="@+id/linearLayoutAd">
+
+        <TextView
+            android:id="@+id/textViewMsg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical|center_horizontal"
+            android:layout_marginTop="60dip"
+            android:text="@string/app_main_location_btntryget"
+            android:textAppearance="?android:attr/textAppearanceMedium"
+            android:textColor="#ffffff" />
+
+        <ImageView
+            android:id="@+id/blankImageView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical|center_horizontal"
+            android:src="@drawable/getting_position_00"
+            android:contentDescription="" />
+
+        <Button
+            android:id="@+id/buttonSetAltitude"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="35dip"
+            android:layout_gravity="center_vertical|center_horizontal"
+            android:text="@string/app_map_setAltitudeManualy"
+            style="@style/DefaultButton"
+            android:textSize="16sp"/>
+
+        <TextView
+            android:id="@+id/textExplain0"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:layout_marginTop="35dip"
+            android:text="@string/explainer"
+            android:textAppearance="?android:attr/textAppearanceSmall"
+            android:textColor="#DDDDDDDD" />
+
+    </LinearLayout>
+</RelativeLayout>

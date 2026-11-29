@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <ImageView
+        android:id="@+id/phoneImg"
+        android:layout_width="148dp"
+        android:layout_height="148dp"
+        android:src="@drawable/satellite"
+        android:layout_marginTop="60dp"
+        android:layout_centerHorizontal="true"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/phoneImg"
+        android:layout_margin="25dp"
+        android:text="@string/permissions_disclaimer"
+        android:textColor="#DDDDDD"
+        android:textSize="21sp"
+        android:gravity="center_horizontal"/>
+
+    <Button
+        android:id="@+id/btnContinue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        style="@style/DefaultButton"
+        android:textSize="19sp"
+        android:text="@string/disclaimer_activity_btncontinue"/>
+
+</RelativeLayout>

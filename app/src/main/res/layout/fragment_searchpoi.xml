@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <include
+        android:id="@+id/search_bar"
+        layout="@layout/searchbar" />
+
+    <RelativeLayout
+        android:id="@+id/powereByWSRel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/search_bar"
+        android:layout_marginTop="4dp"
+        android:layout_centerHorizontal="true">
+
+        <TextView
+            android:id="@+id/poweredBy"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Powered by"
+            android:textColor="@color/orange"
+            android:layout_centerVertical="true"/>
+
+        <ImageView
+            android:id="@+id/wsicon"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:src="@drawable/wsicon"
+            android:layout_toRightOf="@id/poweredBy"
+            android:layout_toEndOf="@+id/poweredBy"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="10dp"
+            android:layout_marginStart="10dp"
+            />
+
+        <ImageView
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:src="@drawable/wslogo"
+            android:layout_toRightOf="@id/wsicon"
+            android:layout_toEndOf="@+id/wsicon"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="2dp"
+            android:layout_marginStart="2dp"
+            />
+
+    </RelativeLayout>
+
+    <android.support.v7.widget.RecyclerView
+        android:id="@+id/list"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/powereByWSRel"
+        android:layout_marginTop="12dp"
+        android:scrollbars="vertical"
+        android:visibility="gone" />
+
+    <ProgressBar
+        style="?android:attr/progressBarStyleLarge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/progressBar"
+        android:layout_centerVertical="true"
+        android:indeterminate="true"
+        android:layout_alignRight="@+id/powereByWSRel"
+        android:layout_alignEnd="@+id/powereByWSRel"
+        android:layout_alignLeft="@+id/powereByWSRel"
+        android:layout_alignStart="@+id/powereByWSRel"
+        android:max="100"
+        android:progress="50"
+        android:indeterminateOnly="true"
+        android:visibility="gone"/>
+
+</RelativeLayout>

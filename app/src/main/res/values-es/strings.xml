@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Oximeter</string>
+    <string name="app_main_gps_disabled">"No se puede obtener tu altitud. El GPS está desactivado. Pulsa en 'Abrir ajustes' para activarlo, y vuelve a intentarlo sino pulsa en 'Continuar' para intentar usar las redes para obtener tu posición."</string>
+    <string name="app_main_location_btnsettings">Abrir ajustes</string>
+    <string name="disclaimer_activity_btncontinue">Continuar</string>
+    <string name="app_main_location_disabled">"No se puede obtener tu altitud. No es posible obtener la posición, los proveedores de ubicaciónes están desactivados. Pulsa en 'Abrir ajustes' para activarlos, y vuelve a intentarlo."</string>
+    <string name="app_main_location_error">"No se puede obtener tu altitud. No es posible obtener la posición, no hay suficiente señal. Pulsa 'Reintentar' para intentarlo de nuevo."</string>
+    <string name="app_main_location_btntryget">Reintentar</string>
+    <string name="app_main_location_get">Obteniendo tu altitud</string>
+    <string name="app_main_location_seterror_alt">No se ha podido establecer la altitud. Comprueba el valor que has indicado.</string>
+    <string name="app_main_location_notavaliable">No disponible</string>
+    <string name="app_map_setAltitude">Por favor, indica tu altitud:</string>
+    <string name="app_map_setAltitudeManualy">Establecer altitud manualmente</string>
+    <string name="back">Volver</string>
+    <string name="altitude">Altitud:</string>
+    <string name="percent_desc">Porcentaje de O2:</string>
+    <string name="explainer">Oximeter permite consultar el porcentaje de Oxígeno respirable a tu altitud. Porcentaje de Oxígeno calculado a partir de tu altitud con respecto a la presión a nivel del mar, este valor puede variar en torno a un 3% en función de la temperatura y humedad de tu ubicación.</string>
+    <string name="share">Compartir resultados de Oximeter</string>
+
+    <string name="soroche_title">Mal agudo de montaña:</string>
+    <string name="soroche">" El mal agudo de montaña (MAM) es también conocido como mal de montaña, mal de altura, soroche, yeyo o apunamiento y se trata de la falta de adaptación del organismo a las alturas y todos los síntomas que esto presenta en el cuerpo. \r\n\r\n Por lo general, quienes están acostumbrados al llano o alturas más o menos bajas, comienzan a sentirlo a los 2500 de altura sobre el nivel del mar y, a más altura, más probable es que se lo note y se lo sufra.\r\n\r\n Sintomas: Intenso dolor de cabeza, fatiga o agotamiento físico, trastorno del sueño, náusea y vómitos, trastornos digestivos, agitación, falta de apetito, agotamiento físico, disnea súbita nocturna (despertar de forma brusca con sensación de ahogo). En tanto, los casos más graves pueden causar Edema Pulmonar de Altitud y Edema Cerebral de Altitud. \r\n\r\n Para evitar el mal de altura o al menos llevarlo un poco mejor será necesario aclimatarse, no agitarse ni realizar esfuerzos físicos al menos durante los primeros días. Además, el día anterior a la llegada al lugar se recomienda dormir bien, comer liviano y evitar las bebidas alcohólicas. \r\n\r\n En tanto, una vez en la altura será necesario descansar durante el primer día, realizar amplias inspiraciones de aire, subir de forma paulatina, hidratarse permanentemente, evitar el alcohol y el tabaco, comer poco pero, cuando se lo haga, elegir los carbohidratos y los alimentos ricos en azúcar, elegir comidas de fácil digestión como las frutas, abrigarse y evitar tomar tranquilizantes. \r\n\r\n Quienes viven en sitios de gran altitud suelen repetir a los viajeros una regla que, de ser respetada, ayudará a soportar el mal de montaña: beber antes de tener sed, comer antes de tener hambre, abrigarse antes de tener frío y descansar antes del agotamiento. \r\n\r\n Fuente: www.diariodelviajero.com"</string>
+
+    <string name="boil_point">Punto de ebullición:</string>
+
+    <string name="rate_this_app_title">Valorar %1$s</string>
+    <string name="rate_this_app_text">Si te gusta usar %1$s, por favor, tomate un segundo para valorarlo. Gracias por la ayuda.</string>
+    <string name="rate_this_app_later">Valorar más tarde</string>
+    <string name="rate_this_app_no">No, gracias</string>
+
+    <string name="app_connectionerror">"Conexión perdida. Reintentando..."</string>
+    <string name="internet_connectionerror">Debes tener conexión a Internet para realizar esta operación.</string>
+    <string name="pleasewait">"Por favor, espere..."</string>
+    <string name="app_main_msg_preparing_view">Preparando vista</string>
+    <string name="altitude_3000">Es probable que comience a sentir la falta de oxígeno con grandes esfuerzos</string>
+    <string name="altitude_4000">Ten cuidado con el mal de altura. Bebe mucha agua y no realices grandes esfuerzos.</string>
+    <string name="altitude_5000">Anda tanquilo y despacio. Controla tu pulso.</string>
+    <string name="altitude_6000">Probablemente eches de menos una botella de oxigeno cerca.</string>
+    <string name="altitude_7800">Estas sobre la "Zona de la muerte", desciende lo antes posible.</string>
+    <string name="search_poi">Buscar montañas</string>
+    <string name="search">Buscar</string>
+    <string name="permissions_disclaimer">Pulse "Permitir" después de pulsar "Continuar" para permitir a Oximeter obtener tu altitud con tu ubicación</string>
+    <string name="peak_name">Nombre montaña</string>
+</resources>

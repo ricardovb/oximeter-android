@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Oximeter</string>
+    <string name="app_main_gps_disabled">"Can't get your altitude. The GPS is disabled. For enable it click on 'Open Settings' and try again else for using other provider click on 'Continue'."</string>
+    <string name="app_main_location_btnsettings">Open settings</string>
+    <string name="disclaimer_activity_btncontinue">Continue</string>
+    <string name="app_main_location_disabled">"Can't get your altitude. Error getting location, the location providers are disabled. Click on 'Open Settings' for make them available, and try again."</string>
+    <string name="app_main_location_error">"Can't get your altitude. Can't get the location, there is no enough signal. Click on 'Retry' to try again."</string>
+    <string name="app_main_location_btntryget">Retry</string>
+    <string name="app_main_location_get">Getting your altitude</string>
+    <string name="app_main_location_seterror_alt">Error setting altitude. Please check the indicated value.</string>
+    <string name="app_main_location_notavaliable">Not available</string>
+    <string name="app_map_setAltitude">Please, set your altitude:</string>
+    <string name="app_map_setAltitudeManualy">Set altitude manually</string>
+    <string name="back">Back</string>
+    <string name="altitude">Altitude:</string>
+    <string name="percent_desc">O2 Percent:</string>
+    <string name="explainer">Oximeter allows you to see the percentage of breathable oxygen to your altitude. Oxygen percentage calculated from your altitude above the sea level pressure, this value can vary from around 3% depending on the temperature and humidity of your location.</string>
+    <string name="app_main_photo_folder" translatable="false">Oximeter</string>
+    <string name="share">Share Oximeter results</string>
+
+    <string name="soroche_title">Acute mountain sickness:</string>
+    <string name="soroche">"The acute mountain sickness (AMS) is also known as altitude sickness, soroche, yeyo or punch and is about the lack of adaptation of the body to the highest altitude, and all the symptoms that this has on the body. \r\n\r\n In general, those accustomed to more or less flat or low altitudes begin to feel the symptoms at 2500 meters high above sea level.\r\n\r\n Symptoms: Vivid headache, fatigue or physical exhaustion, sleep disturbances, nausea and vomiting, digestive disorders, restlessness, lack of appetite, sudden nocturnal dyspnea ( awakening form with sudden feeling of suffocation ). Meanwhile, severe cases can cause Altitude Pulmonary Edema and Cerebral Edema Altitude . \r\n\r\n To avoid altitude sickness or at least take a little better acclimated need not be shaken or physical efforts for at least the first few days. Also, the day before arrival at recommended sleep well, eat light and avoid alcoholic beverages . \r\n\r\n Meanwhile, once in the height will need to rest during the day, make extensive air inspirations, climbing gradually, permanently hydrated, avoid alcohol and snuff, eating little but when it does, choose carbohydrates and foods high in sugar, easily digested meals choose as fruits, shelter and avoid taking tranquilizers. \r\n\r\n Those who live in high altitude sites often repeat travelers a rule which, if respected, will help support mountain sickness: Drink before you are thirsty, eat before you are hungry, shelter before be cold and rest before exhaustion. \r\n\r\n Source : www.diariodelviajero.com"</string>
+
+    <string name="boil_point">Boiling point:</string>
+
+    <string name="rate_this_app_title">Rate %1$s</string>
+    <string name="rate_this_app_text">If you enjoy using %1$s, please take a moment to rate it. Thanks for your support.</string>
+    <string name="rate_this_app_later">Remind me later</string>
+    <string name="rate_this_app_no">No, thanks</string>
+
+    <string name="app_connectionerror">Connection lost. Reconnecting...</string>
+    <string name="internet_connectionerror">You must have Internet access to perform this operation.</string>
+    <string name="pleasewait">"Please wait..."</string>
+    <string name="app_main_msg_preparing_view">Preparing view</string>
+
+    <string name="permissions_disclaimer">"Press 'Allow' after pressing 'Continue' button for allowing Oximeter to obtain your altitude from your location"</string>
+    <string name="altitude_3000">You probably start feeling the lack of oxygen with big efforts</string>
+    <string name="altitude_4000">"Take care with altitude illness. Drink a lot of water and don\'t do big efforts"</string>
+    <string name="altitude_5000">Take it ease, be calm. Watch your pulse</string>
+    <string name="altitude_6000">Probably you miss to have an oxygen bottle close</string>
+    <string name="altitude_7800">You are above the dead zone, leave it as soon as possible</string>
+    <string name="peak_name">Mountain name</string>
+    <string name="search">Search</string>
+    <string name="search_poi">Search mountain</string>
+</resources>
